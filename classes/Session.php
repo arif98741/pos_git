@@ -25,6 +25,7 @@ class Session
         if (self::get("login") == false) {
             self::destroy();
             header('Location: login.php');
+            exit;
         }
     }
 
@@ -54,6 +55,7 @@ class Session
     {
         session_destroy();
         header('Location: login.php');
+        exit;
     }
 
     /**
